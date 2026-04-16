@@ -1,2 +1,0 @@
-# Shopa
-Shopping app
